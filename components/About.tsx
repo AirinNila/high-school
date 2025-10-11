@@ -31,7 +31,7 @@ export function About() {
 
           <div className="grid md:grid-cols-2 gap-8 items-start max-w-5xl mx-auto">
             {/* ভিডিও সেকশন */}
-            <div className="aspect-video bg-[url(/images/school-image-1.webp)] rounded-lg overflow-hidden relative group">
+            <div className="aspect-video bg-[url(/images/madrasa.jpg)] bg-cover rounded-lg overflow-hidden relative group">
               <div className="absolute inset-0 flex items-center justify-center">
                 <Button
                   size="icon"
@@ -85,7 +85,7 @@ export function About() {
         <DialogContent className="max-w-6xl lg:min-w-[60%] w-full">
           <div className="aspect-video w-full">
             <iframe
-              src="https://www.youtube.com/embed/xGSCIk2yWa4?si=ggUPp0TqMMK5bXsN"
+              src="https://www.youtube.com/watch?v=e5Hc2B50Z7c"
               title="YouTube video player"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
