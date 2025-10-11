@@ -3,29 +3,30 @@
 import Link from "next/link";
 import { Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 import Image from "next/image";
+import rlogo from "../public/logos/royal-logo.png"
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
   // এখানে তোমার ক্লায়েন্ট বা পার্টনারদের লোগো এবং নাম যোগ করো
-  const partners = [
-    {
-      name: "AWS",
-      logo: "/logos/Amazon-Web-Services-AWS-Logo-700x394.webp",
-      url: "https://companya.com"
-    },
-    {
-      name: "Supabase",
-      logo: "/logos/supabase-icon.webp",
-      url: "https://companyb.com"
-    },
-    {
-      name: "Suborno.Dev",
-      logo: "https://www.suborno.dev/favicon.ico",
-      url: "https://companyc.com"
-    }
-    // আরও চাইলে যোগ করো
-  ];
+  // const partners = [
+  //   {
+  //     name: "AWS",
+  //     logo: "/logos/Amazon-Web-Services-AWS-Logo-700x394.webp",
+  //     url: "https://companya.com"
+  //   },
+  //   {
+  //     name: "Supabase",
+  //     logo: "/logos/supabase-icon.webp",
+  //     url: "https://companyb.com"
+  //   },
+  //   {
+  //     name: "Suborno.Dev",
+  //     logo: "https://www.suborno.dev/favicon.ico",
+  //     url: "https://companyc.com"
+  //   }
+  //   // আরও চাইলে যোগ করো
+  // ];
 
   return (
     <footer id="main-footer" className="bg-gray-900 text-white py-12">
@@ -34,7 +35,7 @@ export function Footer() {
           {/* যোগাযোগ */}
           <div>
             <h3 className="text-lg font-semibold mb-4">যোগাযোগ</h3>
-            <p>হরিমোহন, রাজশাহী, বাংলাদেশ</p>
+            <p>শংকরবাটী হেফজুল উলুম ফায়েজা খানম কামিল মাদ্রাসা, রাজশাহী, বাংলাদেশ</p>
             <p>ফোন: +৮৮০ ১২৩৪৫৬৭৮৯০</p>
             <p>ইমেইল: info@harimohon.edu.bd</p>
           </div>
@@ -75,16 +76,16 @@ export function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4">সামাজিক মাধ্যম</h3>
             <div className="flex space-x-4">
-              <Link href="https://facebook.com/harimohonschool" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
+              <Link href="https://www.facebook.com/profile.php?id=100063613943809&sk" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
                 <Facebook />
               </Link>
-              <Link href="https://twitter.com/harimohon" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
+              <Link href="/" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
                 <Twitter />
               </Link>
-              <Link href="https://instagram.com/harimohonschool" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
+              <Link href="/" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
                 <Instagram />
               </Link>
-              <Link href="https://linkedin.com/company/harimohon" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
+              <Link href="/" target="_blank" rel="noopener noreferrer" className="hover:text-green-400">
                 <Linkedin />
               </Link>
             </div>
@@ -92,7 +93,7 @@ export function Footer() {
         </div>
 
         {/* পার্টনার লোগো সেকশন */}
-        <div className="mt-12 border-t border-gray-800 pt-8">
+        {/* <div className="mt-12 border-t border-gray-800 pt-8">
           <h4 className="text-white text-center text-lg font-semibold mb-6">আমাদের অংশীদার</h4>
           <div className="flex justify-center items-center gap-8 flex-wrap">
             {partners.map((partner) => (
@@ -114,28 +115,28 @@ export function Footer() {
               </Link>
             ))}
           </div>
-        </div>
+        </div> */}
 
 
         {/*opyright and developed by */}
         <div className="mt-8 pt-8 border-t border-gray-800 text-center">
-          <p>&copy; {currentYear} হরিমোহন স্কুল। সর্বস্বত্ব সংরক্ষিত।</p>
+          <p>&copy; {currentYear} শংকরবাটী হেফজুল উলুম ফায়েজা খানম কামিল মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।</p>
           <p className="mt-2 text-sm text-gray-400 flex items-center justify-center gap-2">
             Developed by{" "}
             <a
-              href="https://www.suborno.dev"
+              href="https://royalitbd.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-green-400 inline-flex items-center gap-2"
             >
               <Image
-                src="https://www.suborno.dev/favicon.ico"
+                src={rlogo}
                 alt="Suborno.Dev"
                 width={80}
                 height={24}
                 className="h-6 w-auto"
               />
-              Suborno.Dev
+              Royal it
             </a>
           </p>
         </div>
