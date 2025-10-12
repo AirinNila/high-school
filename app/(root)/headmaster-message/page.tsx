@@ -20,7 +20,7 @@ export default function HeadmasterMessagePage() {
                             />
 
                             <CardTitle className="text-2xl font-semibold text-green-700">
-                                প্রধান শিক্ষকের বার্তা
+                               অধ্যক্ষের বার্তা
                             </CardTitle>
                             <p className="text-sm text-gray-500">মোঃ আব্দুল খালেক </p>
                         </CardHeader>
